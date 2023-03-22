@@ -1,82 +1,60 @@
-<img src='https://telegra.ph/file/ceda1580c90e06991e883.png' alternate="Meow Meow... Your Internet Gones..." height="250px">
+A HIGHLY ADVANCED TELEGRAM GROUPS MANAGEMENT ROBOT 🤖
 
-# 𝐍𝐞𝐤𝐨 𝐑𝐨𝐛𝐨𝐭 [ BETA ]
-[![License](https://img.shields.io/badge/License-BSD%202--Clause-orange.svg)](https://opensource.org/licenses/BSD-2-Clause) [![DeepSource](https://static.deepsource.io/deepsource-badge-light-mini.svg)](https://deepsource.io/gh/Awesome-Prince/NekoRobot-3/?ref=repository-badge) [![Join Support!](https://img.shields.io/badge/Join%20Channel-!-red)](https://telegram.dog/Besties_XD) [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/) [![Maintenance](https://img.shields.io/badge/Maintained%3F-Yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity) [![GitHub contributors](https://img.shields.io/github/contributors/Naereen/StrapDown.js.svg)](https://GitHub.com/Awesome-Prince/NekoRobot-3/graphs/contributors/)
+<h2 align="center">
+    ─ • Kaori X Probot • ─
+</h2>
 
-A modular telegram Python bot running on python3 with an Sqlalchemy, mongodb database.
-
-###  ╔═━「 Status 」
-
-- [x] Maintained
-- [x] Support Group Available
-- [x] Free
-- [x] OpenSourced
-- [x] Working Instance Available
-- [x] Clean Code
-- [x] Heroku Deploy
-- [x] Docker/Local Machine
-
-╘═━「 Can be found on telegram as [NekoRobot](https://telegram.dog/NekoCuteBot) 」
-
-## ╔═━「 Credits 」
-The bot is based of on the original work done by [PaulSonOfLars](https://github.com/PaulSonOfLars)
-This repo was just reamped to suit an Anime-centric community. All original credits go to Paul and his dedication, Without his efforts, this fork would not have been possible!
-
-### ╔═━「 Creator Info/Credits 」
-
-+ [Lovely-Prince](https://github.com/Awesome-Prince) : OWNER | DEV
-+ [AkshayRajput](https://github.com/TheHamkerCat) : ARQ MODULES
-+ [TheRealPhoenix](https://github.com/rsktg) : BASE
-+ [DragSama](https://github.com/DragSama) : ANIME
-+ [TsunayoshiSawada](https://github.com/TsunayoshiSawada) : BASE
-+ [Pokurt](https://github.com/pokurt) : WHATANIME MODULE API
-+ [Dank-del](https://github.com/Dank-del) : LEWD MODULE
-+ [InukaAsith](https://github.com/InukaAsith) : MEMES, INLINE ETC MODULES 
-+ [AyraHikari](https://github.com/AyraHikari): FED MODULE
-+ [Peaktogoo](https://github.com/peaktogoo) : FED MODULE
-
-╘═━「 Any other authorship/credits can be seen through the commits. 」
-
-[![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
-
-The Support group can be reached out to at [Programmer • Support](https://telegram.dog/Besties_XD) Or [Neko Support (Github)](https://github.com/Awesome-Prince/NekoRobot-3/discussions/15), where you can ask for help about [NekoRobot](https://telegram.dog/NekoCuteBot), discover/request new features, report bugs, and stay in the loop whenever a new update is available. 
-
-<details>
-	<summary>Deploy Options</summary>
-<a href="https://cloud.okteto.com/#/deploy?repository=https://github.com/Awesome-Prince/NekoRobot-3"><img src="https://user-images.githubusercontent.com/36935426/167272305-91fd67c9-c3fc-4b4b-8a73-c35e57c8fcc5.png" height="40"></a>
-<a href="https://heroku.com/deploy?template=https://github.com/Awesome-Prince/NekoRobot-3"><img src="https://www.herokucdn.com/deploy/button.svg" height="40"></a>
-<a href="https://railway.app"><img src="https://railway.app/button.svg" height="40"></a>
-</details> 
-
-<details>
-    <summary>More Deploy Options</summary>
-    <br>
-    <p align="center">
-
-    Deploying on Local Machine
-
+<p align="center">
+  <img src="https://telegra.ph/file/5ff4149d9baaab8030580.jpg">
 </p>
 
-```console
-    ~$ git clone https://github.com/Awesome-Prince/NekoRobot-3.git
-    ~$ cd NekoRobot
-    ~$ cp sample_config.py config.py
-```
+_**Aᴠᴀɪʟᴀʙʟᴇ Oɴ Tᴇʟᴇɢʀᴀᴍ As [KaoriRobot](http://t.me/KaoriXprobot)**_
+━━━━━━━━━━━━━━━━━━━━
 
-Edit Config.py with your own Values
-
-Start with ```python3 -m NekoRobot```
-
-</details>    
-
-<details>
-     <summary>Deploying On IDE VMs Like Repl.it</summary>
-       <br>
-         <p align="left">
-            <b> 
-
-            Refer to Deploying On Local Machine.
-
- </b>
+<p align="center">
+<a href="https://github.com/Obito-xt/KaoriBotF/blob/master/LICENSE"> <img src="https://img.shields.io/badge/License-MIT-red?style=for-the-badge" alt="License" /> </a>
+<a href="https://www.python.org/"> <img src="https://img.shields.io/badge/Written%20in-Python-red?style=for-the-badge&logo=python" alt="Python" /> </a>
+<a href="https://pypi.org/project/Telethon/"> <img src="https://img.shields.io/pypi/v/telethon?color=red&label=telethon&logo=python&logoColor=blue&style=for-the-badge" /></a>
+<a href="https://pypi.org/project/Pyrogram/"> <img src="https://img.shields.io/pypi/v/pyrogram?color=red&label=pyrogram&logo=python&logoColor=blue&style=for-the-badge" /></a>
 </p>
-</details>
+
+━━━━━━━━━━━━━━━━━━━━
+
+<p align="center">
+  <img src="https://te.legra.ph/file/1d770b5d743dd544414cb.jpg">
+</p>
+
+<p align="center">
+<b>𝗗𝗘𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗧𝗛𝗢𝗗𝗦</b>
+</p>
+
+<h3 align="center">
+    ─「 Dᴇᴩʟᴏʏ Oɴ Hᴇʀᴏᴋᴜ 」─
+</h3>
+
+<p align="center"><a href="https://dashboard.heroku.com/new?template=https://github.com/Obito-xt/KaoriBotF"> <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-orange?style=for-the-badge&logo=heroku" width="230" height="39.45"/></a></p>
+
+━━━━━━━━━━X━━━━━━━━━━
+
+<h3 align="center">
+    ─「 Sᴜᴩᴩᴏʀᴛ 」─
+</h3>
+
+<p align="center">
+<a href="https://telegram.me/ProBotLab"><img src="https://img.shields.io/badge/-Support%20Group-red.svg?style=for-the-badge&logo=Telegram"></a>
+</p>
+<p align="center">
+<a href="https://telegram.me/KaoriXupdates"><img src="https://img.shields.io/badge/-Update%20Channel-red.svg?style=for-the-badge&logo=Telegram"></a>
+</p>
+
+━━━━━━━━━━X━━━━━━━━━━
+
+<h3 align="center">
+    ─「 Cʀᴇᴅɪᴛs 」─
+</h3>
+
+- <b>[Aᴋsʜɪᴛ](https://github.com/Obito-xt)  ➻  [Kᴀᴏʀɪ Pʀᴏʙᴏᴛ](https://github.com/Obito-xt/KaoriBotF) </b>
+ 
+<b>Aɴᴅ Aʟʟ Tʜᴇ Cᴏɴᴛʀɪʙᴜᴛᴏʀs Wʜᴏ Hᴇʟᴩᴇᴅ Iɴ Mᴀᴋɪɴɢ Kᴀᴏʀɪ X Pʀᴏʙᴏᴛ Usᴇғᴜʟ & Pᴏᴡᴇʀғᴜʟ 🖤 </b>
+
+━━━━━━━━━━━━━━━━━━━━
